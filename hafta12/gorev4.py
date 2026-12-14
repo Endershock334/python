@@ -16,7 +16,7 @@
 # - Üç tur hayatta kalırsa oyuncu kazansın.
 
 import random
-
+puan = 0
 can = 50
 
 def hasar_al(can, hasar):
@@ -31,3 +31,15 @@ if can <= 0:
     print("kaybettin")
 else:
     print("kazandın")
+
+# ⭐ Bonus – Savaş Sonunda Puan Kazan
+
+# İstenen: Oyuncu üç tur hayatta kalırsa 100 puan kazansın. Kaybederse 0 puan alsın.
+
+if can <= 0:
+    puan == 0
+else:
+    puan += 100
+print("puanın:", puan)
+
+
